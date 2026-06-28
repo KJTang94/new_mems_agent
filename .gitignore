@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+config.json
+*.sqlite3
+*.db
+uploads/
+db/
+log/
+mems.exe
+config_files/.chat_uploads/
+.env
+.env.*
+*.log

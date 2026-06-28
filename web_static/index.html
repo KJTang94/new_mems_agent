@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MEMS Agent</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="mark">M</div>
+          <div>
+            <h1>MEMS Agent</h1>
+            <p>OpenAPI semantic planning</p>
+          </div>
+        </div>
+        <section class="panel statusPanel">
+          <h2>MEMS 服务</h2>
+          <div id="serviceStatus" class="statusRow pending">
+            <span class="dot"></span>
+            <span>检查中</span>
+          </div>
+          <div id="serviceDetail" class="meta">正在连接本地 MEMS API</div>
+        </section>
+      </aside>
+
+      <section class="chat">
+        <div id="messages" class="messages"></div>
+        <form id="chatForm" class="composer">
+          <input id="fileInput" type="file" multiple />
+          <textarea id="messageInput" rows="2" placeholder="输入任务，回车发送，Shift+Enter 换行"></textarea>
+          <button type="submit">发送</button>
+        </form>
+      </section>
+    </main>
+
+    <dialog id="clarifyDialog">
+      <form method="dialog" id="clarifyForm">
+        <header>
+          <h2>确认 API 参数</h2>
+          <p id="clarifyMessage"></p>
+        </header>
+        <div id="clarifyFields" class="fieldList"></div>
+        <footer>
+          <button value="cancel" class="secondary">取消</button>
+          <button value="confirm">确认并执行</button>
+        </footer>
+      </form>
+    </dialog>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

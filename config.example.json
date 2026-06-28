@@ -1,0 +1,20 @@
+{
+  "llm": {
+    "api_key": "set-with-MEMS_AGENT_LLM_API_KEY-or-config-json",
+    "base_url": "https://yunwu.ai/v1",
+    "model": "gpt-5.4"
+  },
+  "mems_api": {
+    "base_url": "http://localhost:80/api/v1",
+    "username": "set-with-MEMS_API_USERNAME-or-config-json",
+    "password": "set-with-MEMS_API_PASSWORD-or-config-json",
+    "secret_key": "set-with-MEMS_API_SECRET_KEY-or-config-json"
+  },
+  "agent": {
+    "openapi_path": "openapi_mems.json",
+    "memory_db": "agent_memory.sqlite3",
+    "uploads_dir": "uploads",
+    "embedding_cache_db": "embedding_cache.sqlite3",
+    "embedding_model": "text-embedding-3-large"
+  }
+}
